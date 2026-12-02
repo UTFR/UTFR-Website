@@ -10,6 +10,7 @@ import Andrei_Berzin from "../assets/Headshots2027/Andrei_Berzin.jpg";
 import Andy_Lee from "../assets/Headshots2027/Andy_Lee.jpg";
 import Avery_Lor from "../assets/Headshots2027/Avery_Lor.jpg";
 import Ayaan_Pathan from "../assets/Headshots2027/Ayaan_Pathan.jpg";
+import Claire_Li from "../assets/Headshots2027/Claire_Li_Smile.jpg";
 import Emily_Wang from "../assets/Headshots2027/Emily_Wang.jpg";
 import Eric_Chen from "../assets/Headshots2027/Eric_Chen.jpg";
 import Eric_Lyu from "../assets/Headshots2027/Eric_Lyu.jpg";
@@ -223,18 +224,18 @@ const dvLeads = [
     program: "CE 2T8 + PEY",
   },
   {
-    name: "Mark Pirner",
-    imageUrl: prefix + "Mark_Pirner.jpg?updatedAt=1758335332573",
-    linkedinUrl: "https://www.linkedin.com/in/markpirner/",
-    title: "Recruitment Lead",
-    program: "CE 2T7",
-  },
-  {
     name: "Ayaan Pathan",
     imageUrl: Ayaan_Pathan,
     linkedinUrl: "https://www.linkedin.com/in/ayaan-path/",
     title: "Controls Lead",
     program: "ECE 2T6+PEY",
+  },
+  {
+    name: "Mark Pirner",
+    imageUrl: prefix + "Mark_Pirner.jpg?updatedAt=1758335332573",
+    linkedinUrl: "https://www.linkedin.com/in/markpirner/",
+    title: "Recruitment Lead",
+    program: "CE 2T7",
   },
 ];
 
@@ -245,6 +246,13 @@ const businessLeads = [
     linkedinUrl: "www.linkedin.com/in/lucabetti828/",
     title: "External Relations",
     program: "Rotman 2T8",
+  },
+  {
+    name: "Claire Li",
+    imageUrl: Claire_Li_Smile,
+    linkedinUrl: "https://www.linkedin.com/in/claire-li-a96b9b322/",
+    title: "Marketing Lead",
+    program: "Rotman Commerce 2T8",
   },
   {
     name: "Yuya Tokai",
