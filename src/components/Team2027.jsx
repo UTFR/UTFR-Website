@@ -252,7 +252,7 @@ const businessLeads = [
     imageUrl: Claire_Li_Smile,
     linkedinUrl: "https://www.linkedin.com/in/claire-li-a96b9b322/",
     title: "Marketing Lead",
-    program: "Rotman Commerce 2T8",
+    program: "Rotman 2T8",
   },
   {
     name: "Yuya Tokai",
@@ -272,7 +272,7 @@ const businessLeads = [
     name: "Vanessa Ng",
     imageUrl: Vanessa_Ng,
     linkedinUrl: "https://www.linkedin.com/in/vanessawyng/",
-    title: "Recruiment Lead",
+    title: "Recruitment Lead",
     program: "Rotman 2T9",
   },
 ];
